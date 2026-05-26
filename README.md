@@ -48,14 +48,14 @@ Cosmic Commerce is a premium, high-performance Multi-Vendor Marketplace platform
     ```
 
 2.  **Environment Configuration**:
-    Create a `.env` file in the root directory with the following variables:
+    Create a `.env` file in the root directory. You can use `.env.example` as a template or use the following:
     ```env
-    POSTGRES_USER=postgres
-    POSTGRES_PASSWORD=password
+    POSTGRES_USER=your_db_user
+    POSTGRES_PASSWORD=your_db_password
     POSTGRES_DB=marketplace_development
     DATABASE_HOST=db
-    DATABASE_USERNAME=postgres
-    DATABASE_PASSWORD=password
+    DATABASE_USERNAME=your_db_user
+    DATABASE_PASSWORD=your_db_password
     RAILS_ENV=development
     ```
 
@@ -92,4 +92,4 @@ Cosmic Commerce is a premium, high-performance Multi-Vendor Marketplace platform
 ```
 
 ## 📜 License
-This project is proprietary and confidential.
+This project is licensed under the MIT License - see the LICENSE file for details (or replace with your preferred license).

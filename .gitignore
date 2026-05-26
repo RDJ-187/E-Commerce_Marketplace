@@ -7,6 +7,7 @@
 .kamal/secrets
 **/secrets
 **/.env*
+!**/.env.example
 
 # ========================
 # Ruby / Rails
