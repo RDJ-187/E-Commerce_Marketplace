@@ -10,8 +10,15 @@ class Product < ApplicationRecord
   has_many :reviews, dependent: :destroy
 
   def image_url
-    if image.attached?
-      Rails.application.routes.url_helpers.rails_blob_url(image, host: 'localhost:3000')
+    # Use image_attachment directly to avoid potential recursion with the 'image' method
+    att = image_attachment
+    if att.present?
+      options = Rails.application.config.action_mailer.default_url_options
+      host = options[:host] || 'localhost'
+      port = options[:port]
+      full_host = port ? "#{host}:#{port}" : host
+      
+      Rails.application.routes.url_helpers.rails_blob_url(att, host: full_host)
     end
   end
 end
