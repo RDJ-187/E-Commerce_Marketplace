@@ -4,6 +4,9 @@
 .env
 .env.*
 *.key
+.kamal/secrets
+**/secrets
+**/.env*
 
 # ========================
 # Ruby / Rails
